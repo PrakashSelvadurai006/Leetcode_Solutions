@@ -336,6 +336,7 @@ This repository is maintained for my personal learning journey. Suggestions and 
 | [3210-find-the-encrypted-string](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -420,6 +421,7 @@ This repository is maintained for my personal learning journey. Suggestions and 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [3174-clear-digits](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3174-clear-digits/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -456,6 +458,7 @@ This repository is maintained for my personal learning journey. Suggestions and 
 | [3354-make-array-elements-equal-to-zero](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3354-make-array-elements-equal-to-zero/) | Easy |
 | [3360-stone-removal-game](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3959-check-good-integer](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3959-check-good-integer/) | Easy |
 | [4020-elevator-requests-i](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/4020-elevator-requests-i/) | Easy |
 ## Binary Search
