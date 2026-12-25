@@ -77,6 +77,7 @@ This repository is maintained for my personal learning journey. Suggestions and 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0492-construct-the-rectangle/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0836-rectangle-overlap/) | Easy |
 | [1025-divisor-game](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/1201-ugly-number-iii/) | Medium |
@@ -387,6 +388,7 @@ This repository is maintained for my personal learning journey. Suggestions and 
 | [0136-single-number](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0268-missing-number/) | Easy |
 | [0389-find-the-difference](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0389-find-the-difference/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -638,6 +640,7 @@ This repository is maintained for my personal learning journey. Suggestions and 
 | [0145-binary-tree-postorder-traversal](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0399-evaluate-division](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0463-island-perimeter](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -669,6 +672,7 @@ This repository is maintained for my personal learning journey. Suggestions and 
 | [0301-remove-invalid-parentheses](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0399-evaluate-division](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0463-island-perimeter](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/PrakashSelvadurai006/Leetcode_Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
